@@ -1,0 +1,6 @@
+{
+  "name": "The Reflection Family Salon",
+  "description": "The Reflection Family Salon — Luxury hair styling, skin care, bridal makeup, and beauty treatments. Rated 4.9/5 across 232 Google Reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
